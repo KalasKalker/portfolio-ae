@@ -1,0 +1,34 @@
+media:
+  input: media
+  output: /media
+content:
+  - name: portfolio
+    label: Ahmet Erdoğan
+    type: file
+    path: portfolio.json
+    fields:
+      - name: projects
+        label: Projeler
+        type: object
+        list:
+          collapsible: {collapsed: true, summary: "{title}"}
+        fields:
+          - {name: title, label: Proje adı, type: string, required: true}
+          - {name: cover, label: Kapak, type: image, required: true}
+          - {name: hidden, label: Yayından gizle, type: boolean}
+          - name: boards
+            label: Sunum paftaları
+            type: object
+            list: true
+            fields:
+              - {name: image, label: Pafta, type: image, required: true}
+              - {name: alt, label: Alternatif metin, type: string}
+      - {name: about, label: About Me paftası, type: image}
+      - {name: first, label: Ad, type: string, required: true}
+      - {name: last, label: Soyad, type: string, required: true}
+      - {name: role, label: Unvan, type: string, required: true}
+      - {name: email, label: E-posta, type: string}
+      - {name: behance, label: Behance URL, type: string}
+      - {name: linkedin, label: LinkedIn URL, type: string}
+      - {name: tagline, label: Alt yazı, type: string}
+

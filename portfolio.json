@@ -1,0 +1,67 @@
+{
+  "about": "/media/about.png",
+  "tagline": "let's create meaningful products",
+  "projects": [
+    {
+      "title": "Addiction Recovery Companion",
+      "cover": "/media/cover0.png",
+      "boards": [
+        {
+          "image": "/media/arc4.webp",
+          "alt": "Ring and companion app"
+        },
+        {
+          "image": "/media/arc5.webp",
+          "alt": "Design decisions and charging"
+        },
+        {
+          "image": "/media/arc6.webp",
+          "alt": "Exploded view and technical drawing"
+        },
+        {
+          "image": "/media/arc7.webp",
+          "alt": "User scenarios"
+        },
+        {
+          "image": "/media/arc8.webp",
+          "alt": "Research insights and interface design"
+        },
+        {
+          "image": "/media/arc9.webp",
+          "alt": "App screens and ring notifications"
+        }
+      ]
+    },
+    {
+      "title": "Shared Wireless Powerbank",
+      "cover": "/media/cover1.png",
+      "boards": []
+    },
+    {
+      "title": "Bottle Opener",
+      "cover": "/media/cover2.png",
+      "boards": []
+    },
+    {
+      "title": "Charging Adapter",
+      "cover": "/media/cover3.png",
+      "boards": []
+    },
+    {
+      "title": "Parametric Lamp",
+      "cover": "/media/cover4.png",
+      "boards": []
+    },
+    {
+      "title": "3D Models, Renders & Other Works",
+      "cover": "/media/cover5.png",
+      "boards": []
+    }
+  ],
+  "first": "ahmet",
+  "last": "erdoğan",
+  "role": "industrial designer",
+  "email": "ahmterd01@gmail.com",
+  "behance": "https://www.behance.net/ahmet-erdogan",
+  "linkedin": "https://www.linkedin.com/in/ahmeterdogan01/"
+}
