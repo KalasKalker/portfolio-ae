@@ -1,5 +1,5 @@
 {
-  "about": "/media/about.png",
+  "about": "/media/about.webp",
   "tagline": "let's create meaningful products",
   "projects": [
     {
@@ -119,7 +119,44 @@
     {
       "title": "3D Models, Renders & Other Works",
       "cover": "/media/cover5.png",
-      "boards": []
+      "boards": [
+        {
+          "image": "/media/other26.webp",
+          "alt": "Joystick assembly, exploded views and color options"
+        },
+        {
+          "image": "/media/other27.webp",
+          "alt": "Two-pin plug assembly and exploded views"
+        },
+        {
+          "image": "/media/other28.webp",
+          "alt": "VR product showroom and moodboard"
+        },
+        {
+          "image": "/media/other29.webp",
+          "alt": "Living room set and dining table"
+        },
+        {
+          "image": "/media/other30.webp",
+          "alt": "Furniture components and exploded views"
+        },
+        {
+          "image": "/media/other31.webp",
+          "alt": "Electrolux Silent Performer Cyclonic rendered in Blender"
+        },
+        {
+          "image": "/media/other32.webp",
+          "alt": "Atolyestone jewelry visualization"
+        },
+        {
+          "image": "/media/other33.webp",
+          "alt": "Heart of the Ocean pendant visualization"
+        },
+        {
+          "image": "/media/other34.webp",
+          "alt": "Zirve Plastik catalogue, Pilgrim magazine and album cover design"
+        }
+      ]
     }
   ],
   "first": "ahmet",
