@@ -35,7 +35,32 @@
     {
       "title": "Shared Wireless Powerbank",
       "cover": "/media/cover1.png",
-      "boards": []
+      "boards": [
+        {
+          "image": "/media/power10.webp",
+          "alt": "Modular Power Hub with three detachable wireless powerbanks"
+        },
+        {
+          "image": "/media/power11.webp",
+          "alt": "Public charging needs and moodboard"
+        },
+        {
+          "image": "/media/power12.webp",
+          "alt": "Shared charging at a café table"
+        },
+        {
+          "image": "/media/power13.webp",
+          "alt": "Charging system, prototypes and internal layout"
+        },
+        {
+          "image": "/media/power14.webp",
+          "alt": "Technical drawings and exploded assembly"
+        },
+        {
+          "image": "/media/power15.webp",
+          "alt": "Display states for charging, battery level and overheating"
+        }
+      ]
     },
     {
       "title": "Bottle Opener",
