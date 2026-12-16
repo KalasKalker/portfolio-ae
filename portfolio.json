@@ -65,17 +65,56 @@
     {
       "title": "Bottle Opener",
       "cover": "/media/cover2.png",
-      "boards": []
+      "boards": [
+        {
+          "image": "/media/opener16.webp",
+          "alt": "Transparent bottle opener and sketches of different grips"
+        },
+        {
+          "image": "/media/opener17.webp",
+          "alt": "Bottle opener form studies and material exploration"
+        },
+        {
+          "image": "/media/opener18.webp",
+          "alt": "Prototype, mold, technical drawings and exploded components"
+        }
+      ]
     },
     {
       "title": "Charging Adapter",
       "cover": "/media/cover3.png",
-      "boards": []
+      "boards": [
+        {
+          "image": "/media/adapter19.webp",
+          "alt": "Charging adapter with sliding sleeve for cable storage"
+        },
+        {
+          "image": "/media/adapter20.webp",
+          "alt": "Adapter sketches, foam models and handling sequence"
+        },
+        {
+          "image": "/media/adapter21.webp",
+          "alt": "Adapter assembly, dimensions and section views"
+        }
+      ]
     },
     {
       "title": "Parametric Lamp",
       "cover": "/media/cover4.png",
-      "boards": []
+      "boards": [
+        {
+          "image": "/media/lamp22.webp",
+          "alt": "Parametric lamp with three diffuser color variations"
+        },
+        {
+          "image": "/media/lamp23.webp",
+          "alt": "Grasshopper definition and adjustable lamp parameters"
+        },
+        {
+          "image": "/media/lamp24.webp",
+          "alt": "Laser cutting layouts and exploded lamp assembly"
+        }
+      ]
     },
     {
       "title": "3D Models, Renders & Other Works",
